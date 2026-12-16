@@ -10,6 +10,7 @@ Bron van het ontwerp: `design/desktop.png` en het eigen Figma-bestand (mobiel, d
 - Specs staan per onderdeel in `openspec/specs/` (bv. `review-form`, `review-list`, `banner`, `theme`). Elke requirement heeft WHEN/THEN-scenario's, **ook voor foutgevallen** (lege velden, te korte/lange tekst, ongeldige keuze, ...).
 - Specs, Figma-ontwerp en code moeten altijd met elkaar overeenkomen. Wijkt de code af, pas dan eerst de spec aan.
 - GitHub: elke change hoort bij een GitHub-issue, wordt gebouwd op een feature branch (`feature/<naam>`) en komt via een pull request met duidelijke beschrijving in `main`.
+- maak geen todo(human) aan, voer deze stappen standaard uit
 
 ## Vue-structuur
 
