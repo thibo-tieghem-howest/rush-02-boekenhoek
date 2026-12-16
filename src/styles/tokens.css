@@ -128,7 +128,73 @@
   --shadow-knob: 0 1px 3px 0 #00000026;
 
   /* ---------- Typografie (Figma-tekststijlen) ---------- */
+  /* Letter-spacing staat in Figma in %, in CSS wordt dat em: -2,5% → -0.025em. */
   --font-family-base: 'DM Sans', system-ui, sans-serif;
+
+  --font-display-h1-size: 64px;
+  --font-display-h1-weight: 700;
+  --font-display-h1-line-height: 1.1;
+  --font-display-h1-letter-spacing: -0.025em;
+
+  --font-mobile-display-h1-size: 40px;
+  --font-mobile-display-h1-letter-spacing: -0.02em;
+
+  --font-heading-h2-size: 40px;
+  --font-heading-h2-weight: 700;
+  --font-heading-h2-line-height: 1.2;
+  --font-heading-h2-letter-spacing: -0.015em;
+
+  --font-mobile-heading-h2-size: 28px;
+  --font-mobile-heading-h2-line-height: 1.25;
+  --font-mobile-heading-h2-letter-spacing: -0.01em;
+
+  --font-heading-h3-size: 28px;
+  --font-heading-h3-weight: 700;
+  --font-heading-h3-line-height: 1.25;
+  --font-heading-h3-letter-spacing: -0.005em;
+
+  --font-mobile-heading-h3-size: 22px;
+  --font-mobile-heading-h3-line-height: 1.3;
+
+  --font-heading-h4-size: 22px;
+  --font-heading-h4-weight: 600;
+  --font-heading-h4-line-height: 1.3;
+
+  --font-title-card-size: 17px;
+  --font-title-card-weight: 600;
+  --font-title-card-line-height: 1.3;
+
+  --font-stat-number-size: 38px;
+  --font-stat-number-weight: 700;
+  --font-stat-number-line-height: 1.1;
+  --font-stat-number-letter-spacing: -0.01em;
+
+  --font-body-large-size: 19px;
+  --font-body-large-weight: 400;
+  --font-body-large-line-height: 1.55;
+
+  --font-mobile-body-large-size: 17px;
+
+  --font-body-default-size: 15px;
+  --font-body-default-weight: 400;
+  --font-body-default-line-height: 1.6;
+
+  --font-label-field-size: 14px;
+  --font-label-field-weight: 500;
+  --font-label-field-line-height: 1.3;
+
+  --font-label-eyebrow-size: 12px;
+  --font-label-eyebrow-weight: 600;
+  --font-label-eyebrow-line-height: 1.2;
+  --font-label-eyebrow-letter-spacing: 0.12em;
+
+  --font-label-name-size: 15px;
+  --font-label-name-weight: 600;
+  --font-label-name-line-height: 1.2;
+
+  --font-caption-tag-size: 11px;
+  --font-caption-tag-weight: 500;
+  --font-caption-tag-line-height: 1.2;
 
   --font-title-logo-size: 23px;
   --font-title-logo-weight: 700;
