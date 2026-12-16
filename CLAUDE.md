@@ -45,7 +45,7 @@ Alle regels worden toegepast op de **getrimde** waarde en staan ook in de spec v
 
 ## Styling, responsive en dark mode
 
-- Volg het ontwerp (`design/desktop.png`) en het eigen Figma-bestand. Gebruik de kleuren uit het ontwerp, geen andere kleurschema's.
+- Volg het ontwerp uit het eigen Figma-bestand wat gegeven word met links. Gebruik de kleuren uit het ontwerp, geen andere kleurschema's.
 - Kleuren, spacing en typografie als CSS custom properties waarvan de namen aansluiten op de Figma-variabelen.
 - Lettertype: DM Sans.
 - Responsive van 360 px tot brede schermen, zonder horizontaal scrollen. Layout met grid of flexbox, met media queries of container queries, volgens het eigen mobiele ontwerp.
