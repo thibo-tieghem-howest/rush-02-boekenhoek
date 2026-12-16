@@ -1,0 +1,27 @@
+schema: spec-driven
+
+context: |
+  Language: nl
+  All artifacts must be written in nl.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+
+  Project: Boekenhoek, een one-page Vue 3 + Vite-app waarop leden van een
+  leesclub boekreviews delen. Ontwerp: design/desktop.png en het eigen
+  Figma-bestand (mobiel, dark mode, formulierstaten).
+  Stack: Vue 3 (Composition API, script setup), Vite, lucide-vue-next, DM Sans.
+  Data: src/assets/reviews.json (velden id, author, book, genre, rating,
+  review, date); dit bestand wordt nooit gemuteerd.
+  Onderdelen (één spec per onderdeel): banner, review-form, review-list, theme, layout.
+  Alle projectregels staan in CLAUDE.md.
+
+rules:
+  proposal:
+    - Vermeld het gekoppelde GitHub-issue (bv. "Issue: #3")
+    - Benoem wat buiten scope valt
+  specs:
+    - Elke requirement heeft minstens één WHEN/THEN-scenario voor het normale geval
+    - Elke requirement met invoer of interactie heeft ook scenario's voor foutgevallen en randgevallen
+    - Validatieregels gelden op de getrimde waarde en vermelden exacte grenzen (bv. 10 en 200 tekens)
+  tasks:
+    - Houd taken klein genoeg voor één commit
+    - Sluit af met een taak "npm run lint en npm run build slagen"
