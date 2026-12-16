@@ -16,7 +16,7 @@ context: |
 
 rules:
   proposal:
-    - Vermeld het gekoppelde GitHub-issue (bv. "Issue: #3")
+    - 'Vermeld het gekoppelde GitHub-issue (bv. "Issue: #3")'
     - Benoem wat buiten scope valt
   specs:
     - Elke requirement heeft minstens één WHEN/THEN-scenario voor het normale geval
