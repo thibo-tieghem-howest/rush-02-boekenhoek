@@ -26,6 +26,16 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Spacing komt van de componenten (gaps uit Figma), niet van standaardmarges van de browser. */
+h1,
+h2,
+h3,
+p,
+address,
+fieldset {
+  margin: 0;
+}
+
 /* Bij een ankerlink zacht scrollen, tenzij de bezoeker minder beweging wil. */
 @media (prefers-reduced-motion: no-preference) {
   html {

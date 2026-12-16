@@ -17,6 +17,12 @@ defineProps({
     type: String,
     default: null,
   },
+  // Enkel voor een <button>: "submit" verzendt het formulier waarin de knop staat.
+  type: {
+    type: String,
+    default: 'button',
+    validator: (value) => ['button', 'submit'].includes(value),
+  },
 })
 </script>
 
@@ -24,7 +30,7 @@ defineProps({
   <component
     :is="href ? 'a' : 'button'"
     :href="href"
-    :type="href ? undefined : 'button'"
+    :type="href ? undefined : type"
     class="button"
     :class="[`button--${variant}`, `button--${size}`]"
   >
