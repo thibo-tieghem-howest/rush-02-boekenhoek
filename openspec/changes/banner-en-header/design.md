@@ -37,11 +37,14 @@ de namen die Figma Dev Mode zelf genereert. Tekststijlen worden `--font-<stijl>-
 `-weight`, `-line-height` (bv. `Title/Logo` → `--font-title-logo-size`); letter-spacing in
 procenten wordt `em` (`-2.5%` → `-0.025em`).
 
-### Dark mode via `data-theme` op `<html>`, met media query als standaard
-- Geen keuze bewaard: `@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) { ... } }`.
-- Expliciete keuze: `data-theme="dark"` of `"light"` op `<html>`.
-De dark-waarden staan in één gedeelde selectorgroep zodat ze niet dubbel geschreven worden.
-- Alternatief: een klasse `.dark` op een wrapper in `App.vue`. Werkt niet voor `body`- en
+### Dark mode via een opgelost `data-theme` op `<html>`
+`<html>` krijgt altijd `data-theme="light"` of `"dark"`: de bewaarde keuze als die geldig is,
+anders de waarde van `prefers-color-scheme`. De CSS kent daardoor maar één dark-blok
+(`:root[data-theme='dark']`).
+- Alternatief 1: `@media (prefers-color-scheme: dark)` plus een `data-theme`-override. Werkt
+  ook zonder JavaScript, maar vraagt alle dark-waarden twee keer in de CSS. De app draait
+  toch al volledig op JavaScript (Vue), dus die winst is er niet.
+- Alternatief 2: een klasse `.dark` op een wrapper in `App.vue`. Werkt niet voor `body`- en
   scrollbar-kleuren en geeft een flits van het verkeerde thema voor Vue mount.
 
 ### Thema-logica in een composable `useTheme()`
@@ -58,7 +61,7 @@ of `null` (= volg systeem). Een `computed` `isDark` combineert keuze en `matchMe
 | Logo                | `SiteLogo.vue`            | geen                                               |
 | Theme Toggle        | `ThemeToggle.vue`         | `v-model` (boolean `isDark`) via `defineModel`     |
 | Announcement Bar    | `AnnouncementBar.vue`     | `message`; emit `close`                            |
-| Header              | `SiteHeader.vue`          | `links` (array)                                    |
+| Header              | `SiteHeader.vue`          | geen: de navigatielinks staan intern, enkel de header gebruikt ze |
 
 De hover-varianten worden CSS `:hover`, niet aparte props. `ThemeToggle` krijgt `v-model`
 omdat het een tweerichtingsbinding op één waarde is; `SiteHeader` koppelt dat aan `useTheme`.
@@ -89,6 +92,5 @@ op de juiste feature card kunnen landen.
   ook gedragen door de positie van de knop en door `aria-checked`. Het icoon is aanvullend.
 - [Tokens met de hand overgenomen] → Kan uit sync raken met Figma. Mitigatie: de namen zijn
   identiek aan Figma Dev Mode, dus een afwijking valt op bij inspectie.
-- [Flits van het verkeerde thema bij laden] → Zonder bewaarde keuze regelt de media query
-  het thema puur in CSS. Met een bewaarde keuze zet een klein inline script in `index.html`
-  `data-theme` vóór de eerste render.
+- [Flits van het verkeerde thema bij laden] → Een klein inline script in `index.html` zet
+  `data-theme` vóór de eerste render; `useTheme()` neemt het daarna over.
