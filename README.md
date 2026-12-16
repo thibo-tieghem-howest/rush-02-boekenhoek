@@ -1,3 +1,5 @@
+https://github.com/thibo-tieghem-howest/rush-02-boekenhoek
+
 # Rush 2 (inhaal): Boekenhoek
 
 Een leesclub wil leden hun reviews van boeken laten delen op een one-page minisite. Je krijgt enkel een screenshot van het desktopontwerp. De rest is aan jou.
@@ -39,3 +41,6 @@ De code (zonder `node_modules`) met de `openspec/`-map, en je Figma-bestand, als
 Lees alles kritisch: ook wat in de starter staat.
 
 ## Figma
+
+
+https://www.figma.com/design/fCIZkWgQgpm8JviIsJahc3/inhaal-rush-02
