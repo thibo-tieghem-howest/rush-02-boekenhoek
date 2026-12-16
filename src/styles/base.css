@@ -1,0 +1,63 @@
+/* Basisstijlen voor de hele pagina. Gebruikt uitsluitend tokens uit tokens.css. */
+
+/*
+ * Layout: in Figma is de inhoud 1200 px breed (1440 − 2 × space/30) en op mobiel staat er
+ * space/6 aan elke kant. De gutter groeit vloeiend mee: nooit minder dan space/6, en op brede
+ * schermen precies genoeg om de inhoud op 1200 px te centreren.
+ * 100% wordt pas ingevuld waar de variabele gebruikt wordt (bv. in padding: breedte van de ouder).
+ */
+:root {
+  --layout-content-width: 1200px;
+  --layout-gutter: max(var(--space-6), (100% - var(--layout-content-width)) / 2);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 360px;
+  font-family: var(--font-family-base);
+  background-color: var(--color-bg-page);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Spacing komt van de componenten (gaps uit Figma), niet van standaardmarges van de browser. */
+h1,
+h2,
+h3,
+p,
+address,
+fieldset {
+  margin: 0;
+}
+
+/* Bij een ankerlink zacht scrollen, tenzij de bezoeker minder beweging wil. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Eén consistente focusindicator voor alle interactieve elementen. */
+:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+/* Tekst die enkel voor schermlezers bedoeld is. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}

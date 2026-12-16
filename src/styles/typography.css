@@ -1,0 +1,125 @@
+/*
+ * Figma-tekststijlen als herbruikbare klassen: "Heading/H2" → .text-heading-h2.
+ * De "Mobile/"-varianten uit Figma zitten in dezelfde klasse (media query onderaan),
+ * zodat een component enkel de klasse hoeft te kennen.
+ * Kleur hoort niet bij een tekststijl (ook niet in Figma) en zet elk component zelf.
+ */
+
+.text-display-h1 {
+  font-size: var(--font-display-h1-size);
+  font-weight: var(--font-display-h1-weight);
+  line-height: var(--font-display-h1-line-height);
+  letter-spacing: var(--font-display-h1-letter-spacing);
+}
+
+.text-heading-h2 {
+  font-size: var(--font-heading-h2-size);
+  font-weight: var(--font-heading-h2-weight);
+  line-height: var(--font-heading-h2-line-height);
+  letter-spacing: var(--font-heading-h2-letter-spacing);
+}
+
+.text-heading-h3 {
+  font-size: var(--font-heading-h3-size);
+  font-weight: var(--font-heading-h3-weight);
+  line-height: var(--font-heading-h3-line-height);
+  letter-spacing: var(--font-heading-h3-letter-spacing);
+}
+
+.text-heading-h4 {
+  font-size: var(--font-heading-h4-size);
+  font-weight: var(--font-heading-h4-weight);
+  line-height: var(--font-heading-h4-line-height);
+}
+
+.text-title-card {
+  font-size: var(--font-title-card-size);
+  font-weight: var(--font-title-card-weight);
+  line-height: var(--font-title-card-line-height);
+}
+
+.text-stat-number {
+  font-size: var(--font-stat-number-size);
+  font-weight: var(--font-stat-number-weight);
+  line-height: var(--font-stat-number-line-height);
+  letter-spacing: var(--font-stat-number-letter-spacing);
+}
+
+.text-body-large {
+  font-size: var(--font-body-large-size);
+  font-weight: var(--font-body-large-weight);
+  line-height: var(--font-body-large-line-height);
+}
+
+.text-body-default {
+  font-size: var(--font-body-default-size);
+  font-weight: var(--font-body-default-weight);
+  line-height: var(--font-body-default-line-height);
+}
+
+.text-body-small {
+  font-size: var(--font-body-small-size);
+  font-weight: var(--font-body-small-weight);
+  line-height: var(--font-body-small-line-height);
+}
+
+.text-label-button {
+  font-size: var(--font-label-button-size);
+  font-weight: var(--font-label-button-weight);
+  line-height: var(--font-label-button-line-height);
+}
+
+.text-label-field {
+  font-size: var(--font-label-field-size);
+  font-weight: var(--font-label-field-weight);
+  line-height: var(--font-label-field-line-height);
+}
+
+.text-label-eyebrow {
+  font-size: var(--font-label-eyebrow-size);
+  font-weight: var(--font-label-eyebrow-weight);
+  line-height: var(--font-label-eyebrow-line-height);
+  letter-spacing: var(--font-label-eyebrow-letter-spacing);
+  text-transform: uppercase;
+}
+
+.text-label-name {
+  font-size: var(--font-label-name-size);
+  font-weight: var(--font-label-name-weight);
+  line-height: var(--font-label-name-line-height);
+}
+
+.text-caption-default {
+  font-size: var(--font-caption-default-size);
+  font-weight: var(--font-caption-default-weight);
+  line-height: var(--font-caption-default-line-height);
+}
+
+.text-caption-tag {
+  font-size: var(--font-caption-tag-size);
+  font-weight: var(--font-caption-tag-weight);
+  line-height: var(--font-caption-tag-line-height);
+}
+
+/* Figma "Mobile/..."-stijlen: enkel grootte, regelhoogte en spatiëring wijzigen. */
+@media (max-width: 767px) {
+  .text-display-h1 {
+    font-size: var(--font-mobile-display-h1-size);
+    letter-spacing: var(--font-mobile-display-h1-letter-spacing);
+  }
+
+  .text-heading-h2 {
+    font-size: var(--font-mobile-heading-h2-size);
+    line-height: var(--font-mobile-heading-h2-line-height);
+    letter-spacing: var(--font-mobile-heading-h2-letter-spacing);
+  }
+
+  .text-heading-h3 {
+    font-size: var(--font-mobile-heading-h3-size);
+    line-height: var(--font-mobile-heading-h3-line-height);
+  }
+
+  .text-body-large {
+    font-size: var(--font-mobile-body-large-size);
+  }
+}
