@@ -88,7 +88,8 @@ Check (geldig), CircleCheck (bevestiging) en Star (rating, gevuld via `fill="cur
   zichtbaar label, de placeholder is nooit de enige info, de score staat ook als tekst voor
   schermlezers en de eyebrow is decoratief naast een `h2`/`h1`. → Te herbekijken in Figma.
 - [Afwijking van Figma: geen voorselectie bij de score] Figma toont score 4 als standaard; dat
-  botst met "Beoordeling verplicht". In Figma wordt een variant zonder keuze toegevoegd.
+  botst met "Beoordeling verplicht". In Figma gebruiken de staten Leeg, Focus en Fout nu de
+  bestaande variant `Score=Geen`, en de staat Fout toont "Kies een score van 1 tot 5.".
 - [Afwijking van Figma: minimumlengte 10 i.p.v. 20 tekens] CLAUDE.md legt 10 vast; de
   foutmelding in Figma wordt aangepast.
 - [Nieuwe reviews verdwijnen bij herladen] Bewust buiten scope (zie proposal).

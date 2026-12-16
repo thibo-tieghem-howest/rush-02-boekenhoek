@@ -1,6 +1,10 @@
 <script setup>
 import { ref } from 'vue'
 import AnnouncementBar from './components/AnnouncementBar.vue'
+import ClubInfoSection from './components/ClubInfoSection.vue'
+import HeroSection from './components/HeroSection.vue'
+import ReviewsSection from './components/ReviewsSection.vue'
+import SiteFooter from './components/SiteFooter.vue'
 import SiteHeader from './components/SiteHeader.vue'
 
 const isBannerVisible = ref(true)
@@ -13,4 +17,10 @@ const isBannerVisible = ref(true)
     @close="isBannerVisible = false"
   />
   <SiteHeader />
+  <main>
+    <HeroSection />
+    <ClubInfoSection />
+    <ReviewsSection />
+  </main>
+  <SiteFooter />
 </template>
